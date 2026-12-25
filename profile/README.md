@@ -10,6 +10,7 @@ Reminix keeps your project state, decisions, documents, files, and standing rule
 - **Web App:** [app.reminix.com](https://app.reminix.com)
 - **Documentation:** [reminix.com/docs](https://reminix.com/docs/)
 - **Remote MCP Endpoint:** `https://mcp.reminix.com/mcp`
+- **X:** [@reminixhq](https://x.com/reminixhq)
 
 ## Public Repositories
 
