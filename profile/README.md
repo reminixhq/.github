@@ -22,4 +22,4 @@ Reminix keeps your project status, facts, decisions, docs, files, and rules in s
 
 ---
 
-*Public repositories in `reminixhq` are synced and released automatically by the Reminix Release App.*
+*Built by [Omsome](https://omsome.com). Public repositories in `reminixhq` are synced and released automatically by the Reminix Release App.*
